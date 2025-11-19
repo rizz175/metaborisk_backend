@@ -1,0 +1,11 @@
+Test Case,Description,Input: Age,Input: Sex,Input: Height (cm),Input: Weight (kg),Input: BMI,Input: Systolic BP,Input: Total Chol,Input: HDL,Input: Smoking,Input: Diabetes (Clinical),Input: A1C,Input: Family Diabetes,Input: Activity Days,Input: Hypertension,Input: Gestational Diabetes,Input: CAC Score,Input: VO2,Input: Sit-Rise,Input: Recovery HR,Expected CVD Points,Expected CVD % Risk,Expected CVD Level,Expected Diabetes Points,Expected Diabetes Level,Expected Physical Points,Expected Physical Level,Fitness Grade,Combined Index
+1,CVD Moderate - client example,65,male,,,"",145,210,35,true,true,"","",,,"",,,"","",12,18.0,Moderate,"","",,"","",Moderate
+2,CVD Low - healthy female,49,female,,,"",115,180,65,false,false,"","",3,,"",,,"","",0,0.0,Low,,"","",Low,Excellent,Low
+3,Diabetes Moderate with A1C,52,male,,,"28",,"","",false,false,5.9,true,1,true,"",,,"","",,,"",9,Moderate,,,"",Moderate
+4,Diabetes High,62,female,,,"32",,"","",false,false,6.6,true,0,true,false,,,"","",,"",12,High,,,"",High
+5,Physical High,70,male,,,"",,"","",false,false,"","",0,false,"",,,18,2,125,,"","",,"",12,High,Needs Improvement,High
+6,CAC Additional Points,60,male,,,"",130,220,45,false,false,"","",3,false,"","",120,"","",,"",7,10.5,Moderate,,"",,"","",Moderate
+7,BMI Auto-Calc,40,male,180,81,"25.0",,"","",false,false,"",false,4,false,"",,,"","",,,"",1,Low,,,"",Low
+8,Invalid Input (Age),10,male,,,,,,,,,,,,,,,,,,,Error,Error,Error,Error,Error,Error,Error,Error,Error
+9,Physical Moderate,55,male,,,"",,"","",false,false,"","",3,false,"",,,32,6,95,,"","",,"",6,Moderate,Good,Moderate
+10,Diabetes Low,38,female,,,"22",,"","",false,false,5.4,false,5,false,false,,,"","",,"",0,Low,,,"",Low,Excellent,Low
